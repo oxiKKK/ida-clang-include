@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1 - 2026-12-09
+
+- Added IDA 9.4 and 9.5 to the supported IDA versions.
+
 ## 1.3.0 - 2026-09-20
 
 - Added optional conversion of integer-valued macros into named enum types.
