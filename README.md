@@ -128,3 +128,7 @@ The API backend uses `ida_srclang` directly. It is the simplest path when IDA's 
 ### External `idaclang`
 
 The external backend is useful when you need parser flags that only `idaclang` exposes. Advanced parser options and parser logging switches in the `Options` dialog apply to this backend, not to the API backend.
+
+## License
+
+MIT License - see [LICENSE](LICENSE) for details.
